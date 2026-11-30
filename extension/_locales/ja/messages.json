@@ -1,0 +1,143 @@
+{
+  "appName": {
+    "message": "ビデオアスク"
+  },
+  "appDescription": {
+    "message": "YouTube のリンクを小さなウィンドウで Gemini に送信します。"
+  },
+  "settingsTitle": {
+    "message": "ビデオアスクの設定"
+  },
+  "sendLink": {
+    "message": "このリンクを Gemini に送信"
+  },
+  "sendPage": {
+    "message": "現在の動画を Gemini に送信"
+  },
+  "sendingTitle": {
+    "message": "送信設定"
+  },
+  "templateLabel": {
+    "message": "追加質問のプロンプト"
+  },
+  "templateHelp": {
+    "message": "{url} で動画リンクを挿入できます。空欄の場合は使用言語の既定文を使います。"
+  },
+  "modeLabel": {
+    "message": "送信方法"
+  },
+  "modeAuto": {
+    "message": "リンクを自動で送信"
+  },
+  "modeManual": {
+    "message": "リンクを入力して手動で送信"
+  },
+  "consentLabel": {
+    "message": "ビデオアスクの使用時に、選択した YouTube リンクを Google Gemini に送信することに同意します。追加質問は私が送信を決めます。"
+  },
+  "firstRun": {
+    "message": "下の同意欄にチェックして保存した後、拡張機能をもう一度実行してください。"
+  },
+  "save": {
+    "message": "設定を保存"
+  },
+  "saved": {
+    "message": "設定を保存しました。"
+  },
+  "saveFailed": {
+    "message": "設定を保存できませんでした。"
+  },
+  "loadFailed": {
+    "message": "設定を読み込めませんでした。"
+  },
+  "shortcutTitle": {
+    "message": "キーボードショートカット"
+  },
+  "changeShortcut": {
+    "message": "ショートカットを変更"
+  },
+  "shortcutHelp": {
+    "message": "ブラウザーの拡張機能設定で変更できます。ブラウザーがアクティブなときに使用できます。"
+  },
+  "shortcutUnassigned": {
+    "message": "未割り当て"
+  },
+  "shortcutFailed": {
+    "message": "ショートカット設定を開けませんでした。edge://extensions/shortcuts または chrome://extensions/shortcuts を開いてください。"
+  },
+  "fillFailed": {
+    "message": "Gemini の入力欄に入力できませんでした。プロンプトをコピーし、手動で送信できます。"
+  },
+  "sendFailed": {
+    "message": "Gemini の自動送信が有効になりませんでした。下書きを確認して手動で送信してください。"
+  },
+  "confirmFailed": {
+    "message": "送信を確認できませんでした。再試行する前に Gemini の会話を確認してください。"
+  },
+  "showPrompt": {
+    "message": "プロンプトを表示"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "prompt": {
+    "message": "プロンプト"
+  },
+  "floatingEnabled": {
+    "message": "YouTube にフローティングボタンを表示する"
+  },
+  "sendWithTime": {
+    "message": "現在の再生位置付きで Gemini に送信"
+  },
+  "defaultFollowup": {
+    "message": "動画の主なポイントと見直す価値のある箇所をまとめてください。"
+  },
+  "advancedTitle": {
+    "message": "詳細設定"
+  },
+  "followupEnabled": {
+    "message": "リンクを自動送信した後、追加質問を下書きする"
+  },
+  "statusOpening": {
+    "message": "Gemini のウィンドウを開いています…"
+  },
+  "statusWaiting": {
+    "message": "Gemini の入力欄を待っています…"
+  },
+  "statusSubmitted": {
+    "message": "リンクを Gemini に送信しました。"
+  },
+  "statusDraft": {
+    "message": "リンクを送信し、追加質問を入力しました。回答が終わったら Enter キーで送信できます。"
+  },
+  "statusManual": {
+    "message": "Gemini ウィンドウで確認し、リンクを手動で送信してください。"
+  },
+  "statusFailed": {
+    "message": "送信できませんでした。Gemini ウィンドウを確認してください。"
+  },
+  "statusClosed": {
+    "message": "Gemini ウィンドウが閉じられました。"
+  },
+  "statusNoTime": {
+    "message": "再生位置を取得できません。動画の再生開始後に再試行してください。"
+  },
+  "statusUncertain": {
+    "message": "送信を確認できませんでした。Gemini ウィンドウを確認してください。"
+  },
+  "statusCheckPopup": {
+    "message": "Gemini ウィンドウで読み込みやログイン状況を確認してください。"
+  },
+  "followupNotFilled": {
+    "message": "リンクを送信しました。回答の後、追加質問をコピーして手動で送信できます。"
+  },
+  "copyText": {
+    "message": "テキストをコピー"
+  },
+  "copiedText": {
+    "message": "コピーしました。"
+  },
+  "statusReviewDraft": {
+    "message": "リンクを送信しました。Gemini の追加質問の下書きを確認してください。"
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-message="settingsTitle"></title>
+  <link rel="stylesheet" href="options.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/icon48.png" width="48" height="48" alt="">
+      <div>
+        <h1 data-message="appName"></h1>
+        <p data-message="appDescription"></p>
+      </div>
+    </header>
+    <section aria-labelledby="sending-title">
+      <h2 id="sending-title" data-message="sendingTitle"></h2>
+      <form id="settings">
+        <fieldset disabled>
+          <p id="consentNote" class="notice" data-message="firstRun" hidden></p>
+          <label for="sendMode" data-message="modeLabel"></label>
+          <select id="sendMode">
+            <option value="auto" data-message="modeAuto"></option>
+            <option value="manual" data-message="modeManual"></option>
+          </select>
+          <label class="checkbox">
+            <input type="checkbox" id="floatingEnabled">
+            <span data-message="floatingEnabled"></span>
+          </label>
+          <details id="advanced">
+            <summary data-message="advancedTitle"></summary>
+            <label class="checkbox">
+              <input type="checkbox" id="followupEnabled">
+              <span data-message="followupEnabled"></span>
+            </label>
+            <div id="followupTemplate" hidden>
+              <label for="promptTemplate" data-message="templateLabel"></label>
+              <textarea id="promptTemplate" rows="4" maxlength="2000" aria-describedby="template-help"></textarea>
+              <p id="template-help" class="hint" data-message="templateHelp"></p>
+            </div>
+          </details>
+          <label class="checkbox">
+            <input type="checkbox" id="consent">
+            <span data-message="consentLabel"></span>
+          </label>
+          <button id="save" type="submit" data-message="save"></button>
+          <span class="status" role="status" id="savedStatus"></span>
+        </fieldset>
+      </form>
+    </section>
+    <section aria-labelledby="shortcuts-title">
+      <h2 id="shortcuts-title" data-message="shortcutTitle"></h2>
+      <dl class="shortcuts">
+        <dt data-message="sendPage"></dt>
+        <dd><kbd data-command="send-page"></kbd></dd>
+        <dt data-message="sendWithTime"></dt>
+        <dd><kbd data-command="send-with-time"></kbd></dd>
+      </dl>
+      <button id="openShortcuts" class="secondary" type="button" data-message="changeShortcut"></button>
+      <p class="hint" data-message="shortcutHelp"></p>
+      <p class="status" role="status" id="shortcutStatus"></p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "appName": {
+    "message": "VideoAsk"
+  },
+  "appDescription": {
+    "message": "Send YouTube links to Gemini in a compact window."
+  },
+  "settingsTitle": {
+    "message": "VideoAsk settings"
+  },
+  "sendLink": {
+    "message": "Send this link to Gemini"
+  },
+  "sendPage": {
+    "message": "Send the current video to Gemini"
+  },
+  "sendingTitle": {
+    "message": "Sending"
+  },
+  "templateLabel": {
+    "message": "Follow-up prompt"
+  },
+  "templateHelp": {
+    "message": "Use {url} to insert the selected video link. Leave blank for the default follow-up in your language."
+  },
+  "modeLabel": {
+    "message": "Send mode"
+  },
+  "modeAuto": {
+    "message": "Send the link automatically"
+  },
+  "modeManual": {
+    "message": "Fill the link for review"
+  },
+  "consentLabel": {
+    "message": "I agree to send the selected YouTube link to Google Gemini when I use VideoAsk. If I enable follow-up drafts, I decide whether to send them."
+  },
+  "firstRun": {
+    "message": "Confirm sharing below and save, then use the extension again."
+  },
+  "save": {
+    "message": "Save settings"
+  },
+  "saved": {
+    "message": "Settings saved."
+  },
+  "saveFailed": {
+    "message": "Could not save settings."
+  },
+  "loadFailed": {
+    "message": "Could not load settings."
+  },
+  "shortcutTitle": {
+    "message": "Keyboard shortcut"
+  },
+  "changeShortcut": {
+    "message": "Change shortcut"
+  },
+  "shortcutHelp": {
+    "message": "Set a shortcut in your browser’s extension settings. Use it while the browser is active."
+  },
+  "shortcutUnassigned": {
+    "message": "Unassigned"
+  },
+  "shortcutFailed": {
+    "message": "Could not open shortcuts. Open edge://extensions/shortcuts or chrome://extensions/shortcuts directly."
+  },
+  "fillFailed": {
+    "message": "Could not fill the Gemini composer. You can copy the prompt and send it manually."
+  },
+  "sendFailed": {
+    "message": "Gemini did not enable automatic sending. Check the draft before sending manually."
+  },
+  "confirmFailed": {
+    "message": "Could not confirm sending. Check the Gemini conversation before retrying."
+  },
+  "showPrompt": {
+    "message": "Show prompt"
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  },
+  "prompt": {
+    "message": "Prompt"
+  },
+  "floatingEnabled": {
+    "message": "Show the floating button on YouTube"
+  },
+  "sendWithTime": {
+    "message": "Send to Gemini with the current timestamp"
+  },
+  "defaultFollowup": {
+    "message": "Summarize the video’s main points and identify sections worth revisiting."
+  },
+  "advancedTitle": {
+    "message": "Advanced settings"
+  },
+  "followupEnabled": {
+    "message": "Prepare a follow-up draft after automatically sending the link"
+  },
+  "statusOpening": {
+    "message": "Opening the Gemini window…"
+  },
+  "statusWaiting": {
+    "message": "Waiting for the Gemini composer…"
+  },
+  "statusSubmitted": {
+    "message": "Link submitted to Gemini."
+  },
+  "statusDraft": {
+    "message": "Link submitted. The follow-up draft is ready. Press Enter after Gemini finishes replying."
+  },
+  "statusManual": {
+    "message": "Review and send the link manually in the Gemini window."
+  },
+  "statusFailed": {
+    "message": "Could not send. Check the Gemini window."
+  },
+  "statusClosed": {
+    "message": "The Gemini window was closed."
+  },
+  "statusNoTime": {
+    "message": "Could not read the current timestamp. Try again once the video starts."
+  },
+  "statusUncertain": {
+    "message": "Could not confirm submission. Check the Gemini window."
+  },
+  "statusCheckPopup": {
+    "message": "Check whether the Gemini window is loading or needs sign-in."
+  },
+  "followupNotFilled": {
+    "message": "The link was submitted. Copy and send the follow-up manually after Gemini replies."
+  },
+  "copyText": {
+    "message": "Copy text"
+  },
+  "copiedText": {
+    "message": "Copied."
+  },
+  "statusReviewDraft": {
+    "message": "Link submitted. Check the draft in Gemini before sending it."
+  }
+}

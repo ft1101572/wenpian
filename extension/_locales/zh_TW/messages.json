@@ -1,0 +1,143 @@
+{
+  "appName": {
+    "message": "問片"
+  },
+  "appDescription": {
+    "message": "在獨立小視窗將 YouTube 連結傳送至 Gemini。"
+  },
+  "settingsTitle": {
+    "message": "問片設定"
+  },
+  "sendLink": {
+    "message": "將此連結傳送至 Gemini"
+  },
+  "sendPage": {
+    "message": "將目前影片傳送至 Gemini"
+  },
+  "sendingTitle": {
+    "message": "傳送設定"
+  },
+  "templateLabel": {
+    "message": "追問提示詞"
+  },
+  "templateHelp": {
+    "message": "使用 {url} 插入本次傳送的影片連結。留白時使用目前語言的預設追問。"
+  },
+  "modeLabel": {
+    "message": "傳送方式"
+  },
+  "modeAuto": {
+    "message": "自動傳送連結"
+  },
+  "modeManual": {
+    "message": "填入連結後手動傳送"
+  },
+  "consentLabel": {
+    "message": "我同意在使用問片時將選取的 YouTube 連結傳送至 Google Gemini。啟用進階追問時，擴充功能會填入草稿，由我決定是否傳送。"
+  },
+  "firstRun": {
+    "message": "請在下方確認資料傳送並儲存，再重新觸發擴充功能。"
+  },
+  "save": {
+    "message": "儲存設定"
+  },
+  "saved": {
+    "message": "已儲存設定。"
+  },
+  "saveFailed": {
+    "message": "儲存失敗，請重試。"
+  },
+  "loadFailed": {
+    "message": "無法載入設定。"
+  },
+  "shortcutTitle": {
+    "message": "快速鍵"
+  },
+  "changeShortcut": {
+    "message": "修改快速鍵"
+  },
+  "shortcutHelp": {
+    "message": "可在瀏覽器的擴充功能快速鍵設定中修改。請在瀏覽器為作用中視窗時使用。"
+  },
+  "shortcutUnassigned": {
+    "message": "尚未設定"
+  },
+  "shortcutFailed": {
+    "message": "無法開啟快速鍵設定。請直接開啟 edge://extensions/shortcuts 或 chrome://extensions/shortcuts。"
+  },
+  "fillFailed": {
+    "message": "無法填入 Gemini 輸入框。你可以複製提示詞並手動傳送。"
+  },
+  "sendFailed": {
+    "message": "Gemini 未啟用自動傳送。請檢查草稿後手動傳送。"
+  },
+  "confirmFailed": {
+    "message": "無法確認是否已傳送。重試前請先查看 Gemini 對話。"
+  },
+  "showPrompt": {
+    "message": "顯示提示詞"
+  },
+  "dismiss": {
+    "message": "關閉提示"
+  },
+  "prompt": {
+    "message": "提示詞"
+  },
+  "floatingEnabled": {
+    "message": "在 YouTube 顯示浮動按鈕"
+  },
+  "sendWithTime": {
+    "message": "附上目前播放時間並傳送至 Gemini"
+  },
+  "defaultFollowup": {
+    "message": "請摘要這部影片的主要觀點，並列出值得回看的段落。"
+  },
+  "advancedTitle": {
+    "message": "進階設定"
+  },
+  "followupEnabled": {
+    "message": "自動傳送連結後預填追問草稿"
+  },
+  "statusOpening": {
+    "message": "正在開啟 Gemini 小視窗…"
+  },
+  "statusWaiting": {
+    "message": "正在等待 Gemini 輸入框…"
+  },
+  "statusSubmitted": {
+    "message": "已將連結提交給 Gemini。"
+  },
+  "statusDraft": {
+    "message": "已提交連結並填好追問草稿。回覆完成後可按 Enter 傳送。"
+  },
+  "statusManual": {
+    "message": "請在 Gemini 小視窗檢查並手動傳送連結。"
+  },
+  "statusFailed": {
+    "message": "傳送失敗，請開啟 Gemini 小視窗檢查。"
+  },
+  "statusClosed": {
+    "message": "Gemini 小視窗已關閉。"
+  },
+  "statusNoTime": {
+    "message": "暫時無法讀取目前播放時間。請在影片開始播放後再試。"
+  },
+  "statusUncertain": {
+    "message": "暫時無法確認連結是否已傳送。請檢查 Gemini 小視窗。"
+  },
+  "statusCheckPopup": {
+    "message": "請開啟 Gemini 小視窗檢查載入或登入狀態。"
+  },
+  "followupNotFilled": {
+    "message": "已提交連結。無法預填追問，請在首次回覆完成後複製並手動傳送。"
+  },
+  "copyText": {
+    "message": "複製文字"
+  },
+  "copiedText": {
+    "message": "已複製。"
+  },
+  "statusReviewDraft": {
+    "message": "已提交連結，請檢查 Gemini 輸入框中的追問草稿。"
+  }
+}

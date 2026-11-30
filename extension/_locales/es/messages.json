@@ -1,0 +1,143 @@
+{
+  "appName": {
+    "message": "VideoAsk"
+  },
+  "appDescription": {
+    "message": "Envía enlaces de YouTube a Gemini en una ventana compacta."
+  },
+  "settingsTitle": {
+    "message": "Ajustes de VideoAsk"
+  },
+  "sendLink": {
+    "message": "Enviar este enlace a Gemini"
+  },
+  "sendPage": {
+    "message": "Enviar el vídeo actual a Gemini"
+  },
+  "sendingTitle": {
+    "message": "Envío"
+  },
+  "templateLabel": {
+    "message": "Instrucciones de seguimiento"
+  },
+  "templateHelp": {
+    "message": "Usa {url} para insertar el enlace. Deja el campo en blanco para usar el texto predeterminado de tu idioma."
+  },
+  "modeLabel": {
+    "message": "Modo de envío"
+  },
+  "modeAuto": {
+    "message": "Enviar el enlace automáticamente"
+  },
+  "modeManual": {
+    "message": "Rellenar el enlace y revisar antes de enviar"
+  },
+  "consentLabel": {
+    "message": "Acepto enviar el enlace de YouTube seleccionado a Google Gemini al usar VideoAsk. Si activo el borrador de seguimiento, yo decido si lo envío."
+  },
+  "firstRun": {
+    "message": "Confirma el envío de datos abajo, guarda los cambios y vuelve a usar la extensión."
+  },
+  "save": {
+    "message": "Guardar ajustes"
+  },
+  "saved": {
+    "message": "Ajustes guardados."
+  },
+  "saveFailed": {
+    "message": "No se pudieron guardar los ajustes."
+  },
+  "loadFailed": {
+    "message": "No se pudieron cargar los ajustes."
+  },
+  "shortcutTitle": {
+    "message": "Atajo de teclado"
+  },
+  "changeShortcut": {
+    "message": "Cambiar atajo"
+  },
+  "shortcutHelp": {
+    "message": "Cambia el atajo en los ajustes de extensiones. Úsalo mientras el navegador esté activo."
+  },
+  "shortcutUnassigned": {
+    "message": "Sin asignar"
+  },
+  "shortcutFailed": {
+    "message": "No se pudieron abrir los atajos. Abre edge://extensions/shortcuts o chrome://extensions/shortcuts."
+  },
+  "fillFailed": {
+    "message": "No se pudo rellenar el campo de Gemini. Puedes copiar las instrucciones y enviarlas manualmente."
+  },
+  "sendFailed": {
+    "message": "Gemini no habilitó el envío automático. Revisa el borrador antes de enviarlo manualmente."
+  },
+  "confirmFailed": {
+    "message": "No se pudo confirmar el envío. Revisa la conversación en Gemini antes de reintentar."
+  },
+  "showPrompt": {
+    "message": "Mostrar instrucciones"
+  },
+  "dismiss": {
+    "message": "Cerrar aviso"
+  },
+  "prompt": {
+    "message": "Instrucciones"
+  },
+  "floatingEnabled": {
+    "message": "Mostrar el botón flotante en YouTube"
+  },
+  "sendWithTime": {
+    "message": "Enviar a Gemini con la marca de tiempo actual"
+  },
+  "defaultFollowup": {
+    "message": "Resume los puntos principales del vídeo e indica los fragmentos que vale la pena volver a ver."
+  },
+  "advancedTitle": {
+    "message": "Ajustes avanzados"
+  },
+  "followupEnabled": {
+    "message": "Preparar un borrador de seguimiento después del envío automático"
+  },
+  "statusOpening": {
+    "message": "Abriendo la ventana de Gemini…"
+  },
+  "statusWaiting": {
+    "message": "Esperando el campo de entrada de Gemini…"
+  },
+  "statusSubmitted": {
+    "message": "Enlace enviado a Gemini."
+  },
+  "statusDraft": {
+    "message": "Enlace enviado y borrador listo. Pulsa Intro cuando Gemini termine de responder."
+  },
+  "statusManual": {
+    "message": "Revisa y envía el enlace manualmente en la ventana de Gemini."
+  },
+  "statusFailed": {
+    "message": "No se pudo enviar. Revisa la ventana de Gemini."
+  },
+  "statusClosed": {
+    "message": "Se cerró la ventana de Gemini."
+  },
+  "statusNoTime": {
+    "message": "No se pudo leer la marca de tiempo. Reintenta cuando empiece el vídeo."
+  },
+  "statusUncertain": {
+    "message": "No se pudo confirmar el envío. Revisa la ventana de Gemini."
+  },
+  "statusCheckPopup": {
+    "message": "Comprueba si Gemini está cargando o necesita que inicies sesión."
+  },
+  "followupNotFilled": {
+    "message": "Enlace enviado. Copia y envía el seguimiento manualmente después de la respuesta."
+  },
+  "copyText": {
+    "message": "Copiar texto"
+  },
+  "copiedText": {
+    "message": "Copiado."
+  },
+  "statusReviewDraft": {
+    "message": "Enlace enviado. Revisa el borrador en Gemini antes de enviarlo."
+  }
+}
